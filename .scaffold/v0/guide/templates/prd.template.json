@@ -1,0 +1,55 @@
+{
+  "$schema": "prd.schema.v0",
+  "project": {
+    "name": "{{PROJECT_NAME}}",
+    "description": "{{PROJECT_DESCRIPTION}}",
+    "tech_stack": {
+      "framework": "{{FRAMEWORK}}",
+      "language": "{{LANGUAGE}}",
+      "test_command": "{{TEST_COMMAND}}",
+      "typecheck_command": "{{TYPECHECK_COMMAND}}",
+      "lint_command": "{{LINT_COMMAND}}"
+    }
+  },
+  "epics": [
+    {
+      "id": "epic-1",
+      "name": "{{EPIC_NAME}}",
+      "description": "{{EPIC_DESCRIPTION}}"
+    }
+  ],
+  "user_stories": [
+    {
+      "id": "story-001",
+      "epic_id": "epic-1",
+      "priority": "P0",
+      "title": "{{STORY_TITLE}}",
+      "as_a": "{{USER_TYPE}}",
+      "i_want": "{{ACTION}}",
+      "so_that": "{{OUTCOME}}",
+      "acceptance_criteria": [
+        "{{CRITERION_1}}",
+        "{{CRITERION_2}}"
+      ],
+      "estimate": "S",
+      "passes": false,
+      "disputed": false,
+      "implementation_notes": ""
+    }
+  ],
+  "disputes": [],
+  "slop_removed": [],
+  "metadata": {
+    "generated_by": "prd-scaffold-v0",
+    "generated_at": "{{ISO_TIMESTAMP}}",
+    "pipeline_version": "v0",
+    "agents_run": [
+      "socratic",
+      "pm",
+      "engineer",
+      "user",
+      "devil",
+      "slop-checker"
+    ]
+  }
+}
